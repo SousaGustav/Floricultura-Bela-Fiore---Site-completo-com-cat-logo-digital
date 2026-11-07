@@ -561,14 +561,14 @@
     "nome": "Solitário de girassol + chocolate Ferrero Rocher",
     "slug": "Solitário-de-girassol-com-embalagem-luxo-cx-de-chocolate-Ferrero-Rocher-com-4-und",
     "codigo": "FL-035",
-    "preco": 85.00,
+    "preco": 100.00,
     "categoria": "Buquê de girassol",
     "tags": ["presente", "romântico", "girassol", "chocolate", "luxo"],
     "imagemPrincipal": "assets/images/produtos/id35.webp",
     "galeria": [
       "assets/images/produtos/id35.webp"
     ],
-    "descricao": "1 girassol com embalagem luxo + cx de chocolate Ferrero Rocher com 4 und. \nR$85,00 Pix, \nR$95,00 Cartão",
+    "descricao": "1 girassol com embalagem luxo + cx de chocolate Ferrero Rocher com 4 und. \nR$100,00 Pix, \nR$115,00 Cartão",
     "descricaoCurta": "Solitário de girassol com embalagem luxo + cx de chocolate Ferrero Rocher com 4 und",
     "disponivel": true,
     "destaque": false
